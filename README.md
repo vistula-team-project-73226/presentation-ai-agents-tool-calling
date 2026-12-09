@@ -6,8 +6,8 @@ Technical presentation for the course Team Project - IT, University of Vistula. 
 
 | Student ID | GitHub | Contribution |
 |---|---|---|
-| [73226] | [vistula-team-project-73226] | [Introduction, message-level tool calling, agent loop, tool design] |
-| [73405] | [vistula-team-project-73405] | [Approval, validation, prompt injection, example design, summary] |
+| 73226 | vistula-team-project-73226 | Introduction, message-level tool calling, agent loop, tool design |
+| 73405 | vistula-team-project-73405 | Approval, validation, prompt injection, example design, summary |
 
 ## Links
 
