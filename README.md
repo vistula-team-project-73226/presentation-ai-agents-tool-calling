@@ -6,13 +6,13 @@ Technical presentation for the course Team Project - IT, University of Vistula. 
 
 | Student ID | GitHub | Contribution |
 |---|---|---|
-| [STUDENT ID 1] | [username 1] | [what you did] |
-| [STUDENT ID 2] | [username 2] | [what your partner did] |
+| [73226] | [vistula-team-project-73226] | [Introduction, message-level tool calling, agent loop, tool design] |
+| [73405] | [vistula-team-project-73405] | [Approval, validation, prompt injection, example design, summary] |
 
 ## Links
 
-- Repository: [your repo URL]
-- Video (YouTube): [video URL]
+- Repository: https://github.com/vistula-team-project-73226/presentation-ai-agents-tool-calling
+- Video (YouTube): https://www.youtube.com/watch?v=U9KpK0InXMg
 - Presentation (PPTX): [your repo URL]/blob/main/presentation.pptx
 
 ## Learning objectives
